@@ -2,8 +2,6 @@
 
 **Flappy Fish** dive into a vibrant, retro-inspired underwater world where the sky isn't the limit—the surface is! In Flappy Fish, you take control of a flying fish with big dreams
 
----
-
 ## 🎮 Gameplay
 The mechanics are simple but the challenge is real:
 * **Tap/Click** to flap your fins and ascend.
